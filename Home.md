@@ -12,3 +12,6 @@ Welcome to the Seasoned-Ribs wiki!
     - 확인 방법 : cmd -> groovy -v 
 
   - sts : Spring Tool Suite : 3.6.4.RELEASE 
+
+  - Eclipse Gradle plugin 
+    - url : http://java.ihoney.pe.kr/300 
