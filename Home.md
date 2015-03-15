@@ -13,5 +13,5 @@ Welcome to the Seasoned-Ribs wiki!
 
   - sts : Spring Tool Suite : 3.6.4.RELEASE 
 
-  - Eclipse Gradle plugin 
+  - Eclipse Gradle plugin   -> 잘 안됨 
     - url : http://java.ihoney.pe.kr/300 
