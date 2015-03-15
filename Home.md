@@ -23,7 +23,4 @@ Welcome to the Seasoned-Ribs wiki!
    - url : http://rogerdudler.github.io/git-guide/index.ko.html
 
 3. gradle 로 프로젝트 만들기
-   - url
-        : http://www.nextree.co.kr/p2437/          
-        : http://egloos.zum.com/kwon37xi/v/4747016
-   
+   - gradle cookbook 번역 : http://kwonnam.pe.kr/wiki/gradle
