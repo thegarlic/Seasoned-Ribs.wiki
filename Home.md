@@ -15,3 +15,6 @@ Welcome to the Seasoned-Ribs wiki!
 
   - Eclipse Gradle plugin   -> 잘 안됨 
     - url : http://java.ihoney.pe.kr/300 
+
+2. git 기초 사용법 
+   - url : http://rogerdudler.github.io/git-guide/index.ko.html
