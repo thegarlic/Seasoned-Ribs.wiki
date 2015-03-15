@@ -12,6 +12,7 @@ Welcome to the Seasoned-Ribs wiki!
     - 확인 방법 : cmd -> groovy -v 
 
   - sts : Spring Tool Suite : 3.6.4.RELEASE 
+    - 최신 버전에서 Gradle IDE 설치하면 잘 안됨. 이유를 모르겠음...
 
   - Eclipse Gradle plugin   -> 잘 안됨 
     - url : http://java.ihoney.pe.kr/300 
